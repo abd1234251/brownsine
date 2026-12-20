@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshBasket Grocery Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="logo" href="#">FreshBasket</a>
+      <div class="cart-pill" id="cartSummary">Cart: 0 items | PKR 0</div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Everyday Groceries, Delivered Fresh</h1>
+      <p>Pick produce, dairy, and bakery staples. Click a category below to filter or add items to your cart.</p>
+    </div>
+    <div class="status-toast" id="statusMessage">Ready to shop</div>
+  </section>
+
+  <main>
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterItems('all', this)">All</button>
+      <button class="filter-btn" onclick="filterItems('produce', this)">Produce</button>
+      <button class="filter-btn" onclick="filterItems('dairy', this)">Dairy</button>
+      <button class="filter-btn" onclick="filterItems('bakery', this)">Bakery</button>
+    </div>
+
+    <section class="grid" id="productGrid">
+      <article class="card" data-category="produce">
+        <div class="emoji-box">🍎</div>
+        <div>
+          <div class="category">Produce</div>
+          <h3>Red Apples (1 kg)</h3>
+        </div>
+        <div class="price-row">
+          <span class="price">PKR 650</span>
+          <button class="add-btn" onclick="updateCart(650, 'Red Apples')">Add</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="produce">
+        <div class="emoji-box">🥦</div>
+        <div>
+          <div class="category">Produce</div>
+          <h3>Fresh Broccoli</h3>
+        </div>
+        <div class="price-row">
+          <span class="price">PKR 320</span>
+          <button class="add-btn" onclick="updateCart(320, 'Fresh Broccoli')">Add</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="dairy">
+        <div class="emoji-box">🥛</div>
+        <div>
+          <div class="category">Dairy</div>
+          <h3>Whole Milk (1 L)</h3>
+        </div>
+        <div class="price-row">
+          <span class="price">PKR 270</span>
+          <button class="add-btn" onclick="updateCart(270, 'Whole Milk')">Add</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="dairy">
+        <div class="emoji-box">🧀</div>
+        <div>
+          <div class="category">Dairy</div>
+          <h3>Cheddar Cheese</h3>
+        </div>
+        <div class="price-row">
+          <span class="price">PKR 1,250</span>
+          <button class="add-btn" onclick="updateCart(1250, 'Cheddar Cheese')">Add</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="bakery">
+        <div class="emoji-box">🍞</div>
+        <div>
+          <div class="category">Bakery</div>
+          <h3>Sourdough Loaf</h3>
+        </div>
+        <div class="price-row">
+          <span class="price">PKR 550</span>
+          <button class="add-btn" onclick="updateCart(550, 'Sourdough Loaf')">Add</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="bakery">
+        <div class="emoji-box">🥐</div>
+        <div>
+          <div class="category">Bakery</div>
+          <h3>Butter Croissants</h3>
+        </div>
+        <div class="price-row">
+          <span class="price">PKR 780</span>
+          <button class="add-btn" onclick="updateCart(780, 'Butter Croissants')">Add</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    FreshBasket Beginner Project &bull; HTML, CSS &amp; Minimal JS
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
